@@ -1,37 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="style.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Me - Warhammer 40k Hobby</title>
+  <meta name="description" content="Contact Pierce with your questions about Warhammer 40k starter sets, miniature assembly, or painting techniques.">
+  <title>Contact Me - Pierce's Warhammer 40k Hobby</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <nav>
-    <a href="index.html">Home</a> |
-    <a href="tools.html">Painting Tools</a> |
-    <a href="models.html">Beginner Models</a> |
-    <a href="gallery.html">Gallery & Tutorials</a> |
-    <a href="contact.html">Contact</a>
-  </nav>
+  <header>
+    <a href="index.html">
+      <img src="images/logo.png" alt="Pierce's Warhammer 40k Hobby Logo" class="logo">
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="tools.html">Painting Tools</a>
+      <a href="models.html">Beginner Models</a>
+      <a href="gallery.html">Gallery &amp; Tutorials</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
 
-  <h1>Contact Me</h1>
-  <p>Have a question about Warhammer 40k or painting miniatures? Send me a message below!</p>
+  <main>
+    <h1>Contact Me About Warhammer 40k</h1>
+    <p>Have a question about Warhammer 40k or painting miniatures? Send me a message below!</p>
 
-  <form action="https://web3forms.com" method="POST">
-    <!-- Replace YOUR_ACCESS_KEY_HERE with the key emailed to you -->
-    <input type="hidden" name="access_key" value="ab041e1d-abaf-42a7-b06d-514376fe4211">
+    <h2>Send a Hobby Question</h2>
+    <form action="https://web3forms.com" method="POST">
+      <input type="hidden" name="access_key" value="ab041e1d-abaf-42a7-b06d-514376fe4211">
 
-    <label for="name">Your Name:</label><br>
-    <input type="text" id="name" name="name" required><br><br>
+      <label for="name">Your Name:</label><br>
+      <input type="text" id="name" name="name" required><br>
 
-    <label for="email">Your Email:</label><br>
-    <input type="email" id="email" name="email" required><br><br>
+      <label for="email">Your Email:</label><br>
+      <input type="email" id="email" name="email" required><br>
 
-    <label for="message">Question / Message:</label><br>
-    <textarea id="message" name="message" rows="5" required></textarea><br><br>
+      <label for="message">Question / Message:</label><br>
+      <textarea id="message" name="message" rows="5" required></textarea><br>
 
-    <button type="submit">Send Message</button>
-  </form>
+      <button type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Pierce's Warhammer 40k Hobby | <a href="index.html">Back to Home</a></p>
+  </footer>
 </body>
 </html>
